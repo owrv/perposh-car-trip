@@ -1,5 +1,5 @@
 import { IsNotEmpty, IsString, MinLength } from 'class-validator';
-import { IsDifferent } from 'src/validators/is-different.decorator';
+import { IsDifferent } from '../validators/is-different.decorator';
 
 export class EstimateRouteInput {
   @IsNotEmpty()

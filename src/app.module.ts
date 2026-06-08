@@ -4,6 +4,8 @@ import { AppService } from './app.service';
 import { RideController } from './ride/ride.controller';
 import { HttpModule } from '@nestjs/axios';
 import { ConfigModule } from '@nestjs/config';
+import { GoogleConfig } from './services/google.config';
+import { GoogleRoutesService } from './services/google-routes.service';
 
 @Module({
   imports: [
@@ -14,6 +16,10 @@ import { ConfigModule } from '@nestjs/config';
     }),
   ],
   controllers: [AppController, RideController],
-  providers: [AppService],
+  providers: [
+    AppService,
+    GoogleConfig,
+    GoogleRoutesService,
+  ],
 })
 export class AppModule {}
